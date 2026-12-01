@@ -23,7 +23,7 @@
         <allure.version>2.29.1</allure.version>
         <!-- Allure commandline has no 2.29.1 release; 2.29.0 is the matching published CLI. -->
         <allure.commandline.version>2.29.0</allure.commandline.version>
-        <json.schema.validator.version>1.5.4</json.schema.validator.version>
+        <json.schema.validator.version>3.0.9</json.schema.validator.version>
         <surefire.version>3.5.2</surefire.version>
         <rest-assured.version>5.5.0</rest-assured.version>
         <datafaker.version>2.4.2</datafaker.version>
