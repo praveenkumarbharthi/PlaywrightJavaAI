@@ -26,7 +26,7 @@
         <json.schema.validator.version>1.5.4</json.schema.validator.version>
         <surefire.version>3.5.2</surefire.version>
         <rest-assured.version>5.5.0</rest-assured.version>
-        <datafaker.version>2.4.2</datafaker.version>
+        <datafaker.version>3.0.0</datafaker.version>
         <wiremock.version>3.10.0</wiremock.version>
         <jacoco.version>0.8.12</jacoco.version>
         <checkstyle.plugin.version>3.6.0</checkstyle.plugin.version>
