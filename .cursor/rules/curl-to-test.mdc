@@ -1,0 +1,10 @@
+---
+description: Convert pasted curl commands into Playwright Java API tests
+globs:
+  - "**/*"
+alwaysApply: true
+---
+
+When the user pastes a curl command, follow `.ai/instructions.md`. When the user also provides Jira Ticket / Test Case IDs, an Expected Sample Response, and Test Cases to Automate, follow `.agents/skills/api-test-case-automation/SKILL.md`.
+
+Parse the curl, execute the live API with Playwright, generate a JUnit test under `src/test/java/com/api/automation/tests/` (or `tests/generated/` for single-curl generation, or `tests/mock/` for stubbed negative cases), write a JSON schema under `src/test/resources/schemas/`, add assertions from the live or sample response, tag with Jira/TC IDs, and run the test. Do not hard-code secrets. Do not ask for confirmation once real inputs are provided.

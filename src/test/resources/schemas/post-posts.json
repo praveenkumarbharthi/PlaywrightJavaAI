@@ -1,0 +1,21 @@
+{
+  "type" : "object",
+  "properties" : {
+    "title" : {
+      "type" : "string",
+      "minLength" : 1
+    },
+    "body" : {
+      "type" : "string",
+      "minLength" : 1
+    },
+    "userId" : {
+      "type" : "integer"
+    },
+    "id" : {
+      "type" : "integer"
+    }
+  },
+  "required" : [ "title", "body", "userId", "id" ],
+  "additionalProperties" : true
+}

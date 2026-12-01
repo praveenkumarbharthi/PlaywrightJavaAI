@@ -1,0 +1,54 @@
+{
+  "type" : "array",
+  "minItems" : 1,
+  "items" : {
+    "type" : "object",
+    "properties" : {
+      "id" : {
+        "type" : "integer"
+      },
+      "name" : {
+        "type" : "string",
+        "minLength" : 1
+      },
+      "company" : {
+        "type" : "string",
+        "minLength" : 1
+      },
+      "username" : {
+        "type" : "string",
+        "minLength" : 1
+      },
+      "email" : {
+        "type" : "string",
+        "minLength" : 1
+      },
+      "address" : {
+        "type" : "string",
+        "minLength" : 1
+      },
+      "zip" : {
+        "type" : "string",
+        "minLength" : 1
+      },
+      "state" : {
+        "type" : "string",
+        "minLength" : 1
+      },
+      "country" : {
+        "type" : "string",
+        "minLength" : 1
+      },
+      "phone" : {
+        "type" : "string",
+        "minLength" : 1
+      },
+      "photo" : {
+        "type" : "string",
+        "minLength" : 1
+      }
+    },
+    "required" : [ "id", "name", "company", "username", "email", "address", "zip", "state", "country", "phone", "photo" ],
+    "additionalProperties" : true
+  }
+}
