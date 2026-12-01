@@ -27,7 +27,7 @@
         <surefire.version>3.5.2</surefire.version>
         <rest-assured.version>5.5.0</rest-assured.version>
         <datafaker.version>2.4.2</datafaker.version>
-        <wiremock.version>3.10.0</wiremock.version>
+        <wiremock.version>3.13.2</wiremock.version>
         <jacoco.version>0.8.12</jacoco.version>
         <checkstyle.plugin.version>3.6.0</checkstyle.plugin.version>
         <quality.gate.enforce>false</quality.gate.enforce>
