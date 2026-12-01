@@ -18,7 +18,7 @@
         <junit.version>5.11.4</junit.version>
         <jackson.version>2.18.2</jackson.version>
         <assertj.version>3.27.3</assertj.version>
-        <slf4j.version>2.0.16</slf4j.version>
+        <slf4j.version>2.0.20</slf4j.version>
         <logback.version>1.5.16</logback.version>
         <allure.version>2.29.1</allure.version>
         <!-- Allure commandline has no 2.29.1 release; 2.29.0 is the matching published CLI. -->
